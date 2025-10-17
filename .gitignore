@@ -1,0 +1,30 @@
+# --- Clojure / Shadow-CLJS ---
+.cpcache/
+.shadow-cljs/
+.shadow-cljs-jar/
+target/
+out/
+.repl/
+.nrepl-port
+.calva/
+.lsp/
+
+# Saídas do build (CLJS gerado)
+resources/public/js/
+resources/public/manifest.edn
+
+# --- Node / npm / yarn / pnpm / bun ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.bun*
+.bun-install
+
+# --- SO / Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp

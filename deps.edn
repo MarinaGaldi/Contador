@@ -1,0 +1,17 @@
+{
+ :paths ["src" "resources"]
+
+ :deps
+ {org.clojure/clojure {:mvn/version "1.11.3"}
+  ring/ring-core {:mvn/version "1.12.1"}
+  ring/ring-jetty-adapter {:mvn/version "1.12.1"}
+  com.datomic/local {:mvn/version "1.0.291"}
+  reagent/reagent {:mvn/version "1.2.0"}
+  thheller/shadow-cljs    {:mvn/version "2.28.19"}
+  com.fasterxml.jackson.core/jackson-core {:mvn/version "2.16.1"}
+  com.cognitect/transit-clj            {:mvn/version "1.0.333"}}
+
+ :aliases
+ {:run {:main-opts ["-m" "contador.server"]}}}
+
+
